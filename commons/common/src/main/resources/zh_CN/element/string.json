@@ -1,0 +1,296 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "健康生活"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "运动总有新玩法"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "健康生活"
+    },
+    {
+      "name": "healthy_life",
+      "value": "健康生活"
+    },
+    {
+      "name": "target_progress",
+      "value": "目标进度"
+    },
+    {
+      "name": "task_list",
+      "value": "任务列表"
+    },
+    {
+      "name": "week_shorthand_mon",
+      "value": "一"
+    },
+    {
+      "name": "week_shorthand_tue",
+      "value": "二"
+    },
+    {
+      "name": "week_shorthand_wed",
+      "value": "三"
+    },
+    {
+      "name": "week_shorthand_thu",
+      "value": "四"
+    },
+    {
+      "name": "week_shorthand_fri",
+      "value": "五"
+    },
+    {
+      "name": "week_shorthand_sat",
+      "value": "六"
+    },
+    {
+      "name": "week_shorthand_sun",
+      "value": "日"
+    },
+    {
+      "name": "no_task",
+      "value": ""
+    },
+    {
+      "name": "task_getup",
+      "value": "早起"
+    },
+    {
+      "name": "task_drink",
+      "value": "喝水"
+    },
+    {
+      "name": "task_apple",
+      "value": "吃苹果"
+    },
+    {
+      "name": "task_smile",
+      "value": "每日微笑"
+    },
+    {
+      "name": "task_brush",
+      "value": "每日刷牙"
+    },
+    {
+      "name": "task_sleep",
+      "value": "早睡"
+    },
+    {
+      "name": "clock_in",
+      "value": "打卡"
+    },
+    {
+      "name": "got_it",
+      "value": "知道了"
+    },
+    {
+      "name": "was_done",
+      "value": "已完成"
+    },
+    {
+      "name": "my_achievement",
+      "value": "我的成就"
+    },
+    {
+      "name": "achievement_level",
+      "value": "连续%s天达成"
+    },
+    {
+      "name": "mine_personal_data",
+      "value": "个人资料"
+    },
+    {
+      "name": "mine_check_updates",
+      "value": "检查更新"
+    },
+    {
+      "name": "mine_about",
+      "value": "关于"
+    },
+    {
+      "name": "mine_achievement",
+      "value": "成就"
+    },
+    {
+      "name": "add_task",
+      "value": "添加任务"
+    },
+    {
+      "name": "edit_task",
+      "value": "编辑任务"
+    },
+    {
+      "name": "task_opened",
+      "value": "已开启"
+    },
+    {
+      "name": "target_setting",
+      "value": "目标设置"
+    },
+    {
+      "name": "complete",
+      "value": "完成"
+    },
+    {
+      "name": "tab_home",
+      "value": "首页"
+    },
+    {
+      "name": "tab_achievement",
+      "value": "成就"
+    },
+    {
+      "name": "tab_mine",
+      "value": "我的"
+    },
+    {
+      "name": "skip_ads",
+      "value": "跳过广告 %d s"
+    },
+    {
+      "name": "privacy_title",
+      "value": "请在“健康生活”权限管理中开启“XX”权限"
+    },
+    {
+      "name": "privacy_desc",
+      "value": "该功能支持XX…（功能介绍）"
+    },
+    {
+      "name": "confirm",
+      "value": "确定"
+    },
+    {
+      "name": "exit",
+      "value": "退出"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "user_name",
+      "value": "Jolin"
+    },
+    {
+      "name": "user_level",
+      "value": "LV.7"
+    },
+    {
+      "name": "user_signature",
+      "value": "这是一条简短的个人签名"
+    },
+    {
+      "name": "unit_liter",
+      "value": "L"
+    },
+    {
+      "name": "unit_number",
+      "value": "个"
+    },
+    {
+      "name": "unit_times",
+      "value": "次"
+    },
+    {
+      "name": "task_run",
+      "value": "跑步"
+    },
+    {
+      "name": "unit_km",
+      "value": "公里"
+    },
+    {
+      "name": "unit_pre_day",
+      "value": "/ 天"
+    },
+    {
+      "name": "profile_edit_title",
+      "value": "编辑资料"
+    },
+    {
+      "name": "profile_avatar",
+      "value": "头像"
+    },
+    {
+      "name": "profile_nickname",
+      "value": "昵称"
+    },
+    {
+      "name": "profile_gender",
+      "value": "性别"
+    },
+    {
+      "name": "profile_gender_male",
+      "value": "男"
+    },
+    {
+      "name": "profile_gender_female",
+      "value": "女"
+    },
+    {
+      "name": "profile_gender_secret",
+      "value": "保密"
+    },
+    {
+      "name": "profile_birth_date",
+      "value": "出生日期"
+    },
+    {
+      "name": "profile_height",
+      "value": "身高"
+    },
+    {
+      "name": "profile_weight",
+      "value": "体重"
+    },
+    {
+      "name": "profile_height_unit",
+      "value": "cm"
+    },
+    {
+      "name": "profile_weight_unit",
+      "value": "kg"
+    },
+    {
+      "name": "profile_save",
+      "value": "保存"
+    },
+    {
+      "name": "enable_reminder",
+      "value": "开启提醒"
+    },
+    {
+      "name": "reminder_start_time",
+      "value": "提醒时间"
+    },
+    {
+      "name": "reminder_frequency",
+      "value": "提醒频率"
+    },
+    {
+      "name": "reminder_end_time",
+      "value": "结束时间"
+    },
+    {
+      "name": "reminder_freq_30min",
+      "value": "30分钟"
+    },
+    {
+      "name": "reminder_freq_1h",
+      "value": "1小时"
+    },
+    {
+      "name": "reminder_freq_2h",
+      "value": "2小时"
+    },
+    {
+      "name": "reminder_freq_3h",
+      "value": "3小时"
+    }
+  ]
+}
